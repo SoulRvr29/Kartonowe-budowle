@@ -48,6 +48,7 @@ const routes = [
   "/WilczySzaniec",
   "/StarshipS30",
   "/SLS",
+  "/Malbork",
   "/P-51BMustang",
   "/Oswietlenie",
   "/Roslinnosc",

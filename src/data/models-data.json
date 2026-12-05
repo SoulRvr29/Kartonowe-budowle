@@ -1793,7 +1793,7 @@
     "name": "Lądownik księżycowy LM-7 Aquarius",
     "Galeria": {
       "z budowy": {
-        "quantity": 107,
+        "quantity": 130,
         "format": ".webp",
         "full": "./models/apollo13/build/full-res/apollo13-b",
         "thumb": "./models/apollo13/build/thumb/apollo13-thumb-b"
@@ -1801,5 +1801,40 @@
     },
     "photo": "models/apollo13/apollo13-photo",
     "description": "Dwuczłonowy statek kosmiczny zaprojektowany w ramach programu Apollo do operacji kosmicznych w pobliżu Księżyca i na jego powierzchni, składający się z członu zniżania i członu wznoszenia."
+  },
+  {
+    "id": 42,
+    "new": false,
+    "component": "Malbork",
+    "typ": "zamki i ratusze",
+    "oświetlenie": false,
+    "rok ukończenia": 2007,
+    "link": "/Malbork",
+    "cover": "models/malbork/malbork-cover.jpg",
+    "position": [54.039815337, 19.028474454],
+    "address": "Starościńska 1, 82-200 Malbork",
+    "info": {
+      "Wydawca": "GPM",
+      "Skala": "1:500",
+      "Rok wydania": 2007,
+      "Stopień trudności": 3,
+      "Ilość stron": 12,
+      "Długość": "50cm",
+      "Szerokość": "35cm",
+      "Wysokość": "17cm"
+    },
+    "name": "Zamek w Malborku",
+    "card": "./cards/malbork-card.webp",
+    "icon": "./models-icons/malbork-icon.png",
+    "Galeria": {
+      "dzienna": {
+        "quantity": 46,
+        "format": ".webp",
+        "full": "./models/malbork/full-res/malbork-d",
+        "thumb": "./models/malbork/thumb/malbork-thumb-d"
+      }
+    },
+    "photo": "models/malbork/malbork-photo",
+    "description": "Gotycka twierdza wzniesiona przez zakon krzyżacki w XIII wieku, będąca niegdyś siedzibą wielkich mistrzów zakonu i jednym z największych zamków ceglanych na świecie."
   }
 ]

@@ -20,7 +20,7 @@ const Apollo13Report = () => {
       />
 
       {reportState === true && (
-        <div className="pt-2 pb-6 max-lg:py-0 max-lg:-my-2 ">
+        <div className="pt-2 pb-6  ">
           <PhotoProvider loadingElement={<div className="loader"></div>}>
             <PaginationNav
               currentPage={currentPage}
@@ -1016,6 +1016,117 @@ const Apollo13Report = () => {
                         className="report-photo"
                         src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b95.webp"
                         alt="boczne ścianki i wnęka pod podłogą - widok 2"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Zrobiłem kolejne podświetlane panele. Umieściłem w każdym po
+                    dwie diody.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b96.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b96.webp"
+                        alt="podświetlany panel z dwiema diodami - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b97.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b97.webp"
+                        alt="podświetlany panel z dwiema diodami - widok 2"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Przykleiłem je wraz z kolejnymi elementami na bocznej
+                    ściance.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b98.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b98.webp"
+                        alt="podświetlane panele i elementy przyklejone na bocznej ściance - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b99.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b99.webp"
+                        alt="podświetlane panele i elementy przyklejone na bocznej ściance - widok 2"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b100.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b100.webp"
+                        alt="podświetlane panele i elementy przyklejone na bocznej ściance - widok 3"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Podobnie wygląda druga strona. Żółte uchwyty zrobiłem z
+                    drutu 1mm.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b101.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b101.webp"
+                        alt="druga strona lądownika z żółtymi uchwytami z drutu 1 mm"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>Na górze wkleiłem taką oto osłonę.</p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b102.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b102.webp"
+                        alt="osłona wklejona na górze lądownika - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b103.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b103.webp"
+                        alt="osłona wklejona na górze lądownika - widok 2"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b104.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b104.webp"
+                        alt="osłona wklejona na górze lądownika - widok 3"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b105.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b105.webp"
+                        alt="osłona wklejona na górze lądownika - widok 4"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Na głównym panelu sterowania jedna para drążków była płaska,
+                    więc postanowiłem je dorobić.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b106.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b106.webp"
+                        alt="dorobione drążki na głównym panelu sterowania - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b107.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b107.webp"
+                        alt="dorobione drążki na głównym panelu sterowania - widok 2"
                       />
                     </PhotoView>
                   </div>
