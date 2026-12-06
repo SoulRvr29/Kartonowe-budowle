@@ -108,5 +108,10 @@
     "id": 21,
     "date": "04-12-2026",
     "description": "Nowa galeria - Zamek w Malborku"
+  },
+  {
+    "id": 22,
+    "date": "06-12-2026",
+    "description": "Nowa galeria - Zamek na Wawelu"
   }
 ]

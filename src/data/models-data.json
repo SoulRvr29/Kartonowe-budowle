@@ -1836,5 +1836,40 @@
     },
     "photo": "models/malbork/malbork-photo",
     "description": "Gotycka twierdza wzniesiona przez zakon krzyżacki w XIII wieku, będąca niegdyś siedzibą wielkich mistrzów zakonu i jednym z największych zamków ceglanych na świecie."
+  },
+  {
+    "id": 43,
+    "new": false,
+    "component": "Wawel",
+    "typ": "zamki i ratusze",
+    "oświetlenie": false,
+    "rok ukończenia": 2005,
+    "link": "/Wawel",
+    "cover": "models/wawel/wawel-cover.jpg",
+    "position": [50.05430722, 19.93603634],
+    "address": "Wawel 5, 31-001 Kraków",
+    "info": {
+      "Wydawca": "GPM",
+      "Skala": "1:500",
+      "Rok wydania": 2004,
+      "Stopień trudności": 3,
+      "Ilość stron": 16,
+      "Długość": "80cm",
+      "Szerokość": "50cm",
+      "Wysokość": "16cm"
+    },
+    "name": "Zamek na Wawelu",
+    "card": "./cards/wawel-card.webp",
+    "icon": "./models-icons/wawel-icon.png",
+    "Galeria": {
+      "dzienna": {
+        "quantity": 33,
+        "format": ".webp",
+        "full": "./models/wawel/full-res/wawel-d",
+        "thumb": "./models/wawel/thumb/wawel-thumb-d"
+      }
+    },
+    "photo": "models/wawel/wawel-photo",
+    "description": " Zamek królewski w Krakowie, będący siedzibą królów Polski i jednym z najważniejszych zabytków w kraju, położony na Wzgórzu Wawelskim nad Wisłą."
   }
 ]

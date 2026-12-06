@@ -49,6 +49,7 @@ const routes = [
   "/StarshipS30",
   "/SLS",
   "/Malbork",
+  "/Wawel",
   "/P-51BMustang",
   "/Oswietlenie",
   "/Roslinnosc",
