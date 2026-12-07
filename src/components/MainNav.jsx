@@ -2,9 +2,21 @@ import Card from "./Card.jsx";
 import modelsData from "../data/models-data.json";
 import { useState, useRef } from "react";
 import { FaCaretLeft, FaCaretRight, FaArrowsLeftRight } from "react-icons/fa6";
-import { IoIosArrowUp } from "react-icons/io";
 import SearchBar from "./SearchBar.jsx";
 
+const scales = modelsData
+  .reduce((acc, item) => {
+    if (item.info.Skala && !acc.includes(item.info.Skala.split(" ")[0])) {
+      acc.push(item.info.Skala.split(" ")[0]);
+    }
+    return acc;
+  }, [])
+  .sort((a, b) => {
+    const scaleA = parseInt(a.split(":")[1]);
+    const scaleB = parseInt(b.split(":")[1]);
+    return scaleA - scaleB;
+  });
+// console.log(scales);
 const Nav_li = ({ name, activeList, setActiveList, completeData, setData }) => {
   return (
     <button
@@ -42,6 +54,12 @@ const Nav_li = ({ name, activeList, setActiveList, completeData, setData }) => {
                   typeof item.info[key] === "string" &&
                   item.info[key].includes("http"),
               );
+            }),
+          );
+        else if (scales.includes(name.split(" ")[0]))
+          setData(
+            completeData.filter((item) => {
+              return item.info.Skala.split(" ")[0] == name;
             }),
           );
         else {
@@ -191,6 +209,25 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
             completeData={completeData}
             setData={setData}
           />
+        </ul>
+      </div>
+      <div className={navState ? "relative mx-8 max-sm:mx-0" : "hidden"}>
+        <ul className="flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 ">
+          {scales.map((scale, index) => (
+            <>
+              <Nav_li
+                key={scale}
+                name={scale}
+                activeList={activeList}
+                setActiveList={setActiveList}
+                completeData={completeData}
+                setData={setData}
+              />
+              {index < scales.length - 1 && (
+                <span className="max-sm:hidden">-</span>
+              )}
+            </>
+          ))}
         </ul>
       </div>
       {/* NAVIGATION */}

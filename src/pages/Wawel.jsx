@@ -1,7 +1,7 @@
 import ArticleHeader from "../components/ArticleHeader";
 import Gallery from "../components/Gallery";
 import ModelInfo from "../components/ModelInfo";
-import MalborkHistory from "../historySections/MalborkHistory";
+import WawelHistory from "../historySections/WawelHistory";
 import Comments from "../components/Comments";
 import { useEffect } from "react";
 
@@ -16,7 +16,7 @@ const Article = ({ id }) => {
       <ModelInfo id={id} />
       <Gallery id={id} />
       <Comments id={id} />
-      {/* <MalborkHistory id={id} /> */}
+      <WawelHistory id={id} />
     </>
   );
 };
