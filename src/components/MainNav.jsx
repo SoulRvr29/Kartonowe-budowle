@@ -16,7 +16,20 @@ const scales = modelsData
     const scaleB = parseInt(b.split(":")[1]);
     return scaleA - scaleB;
   });
-// console.log(scales);
+
+const categories = [
+  "wszystko",
+  "latarnie morskie",
+  "zamki i ratusze",
+  "kościoły",
+  "astronautyka",
+  "figurki",
+  "samoloty",
+  "z oświetleniem",
+  "z relacją",
+  "darmowe",
+];
+
 const Nav_li = ({ name, activeList, setActiveList, completeData, setData }) => {
   return (
     <button
@@ -122,97 +135,23 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
       {/* CATEGORIES LIST */}
       <div className={navState ? "relative mx-8 max-sm:mx-0" : "hidden"}>
         <ul className="flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 ">
-          <Nav_li
-            name="wszystko"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          />{" "}
-          <span className=" max-sm:hidden ">-</span>
-          <Nav_li
-            name="latarnie morskie"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          />{" "}
-          <span className=" max-sm:hidden ">-</span>
-          <Nav_li
-            name="zamki i ratusze"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          />
-          <span className=" max-sm:hidden ">-</span>
-          <Nav_li
-            name="kościoły"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          />{" "}
-          <span className=" max-sm:hidden ">-</span>
-          <Nav_li
-            name="astronautyka"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          />{" "}
-          <span className=" max-sm:hidden ">-</span>
-          <Nav_li
-            name="figurki"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          />
-          <span className=" max-sm:hidden ">-</span>
-          <Nav_li
-            name="samoloty"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          />
-          <span className=" max-sm:hidden ">-</span>
-          <Nav_li
-            name="z oświetleniem"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          />
-          <span className=" max-sm:hidden ">-</span>
-          <Nav_li
-            name="z relacją"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          />
-          {/* <span className=" max-sm:hidden ">-</span>
-          <Nav_li
-            name="gpm"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          /> */}
-          <span className=" max-sm:hidden ">-</span>
-          <Nav_li
-            name="darmowe"
-            activeList={activeList}
-            setActiveList={setActiveList}
-            completeData={completeData}
-            setData={setData}
-          />
+          {categories.map((category, index) => (
+            <>
+              {" "}
+              <Nav_li
+                name={category}
+                activeList={activeList}
+                setActiveList={setActiveList}
+                completeData={completeData}
+                setData={setData}
+              />{" "}
+              {index < categories.length - 1 && (
+                <span className="max-sm:hidden">-</span>
+              )}
+            </>
+          ))}
         </ul>
-      </div>
-      <div className={navState ? "relative mx-8 max-sm:mx-0" : "hidden"}>
-        <ul className="flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 ">
+        <ul className="flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light dark:text-opacity-60 text-opacity-60 max-sm:dark:text-opacity-100 max-sm:text-opacity-100 text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 ">
           {scales.map((scale, index) => (
             <>
               <Nav_li
