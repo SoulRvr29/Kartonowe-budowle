@@ -27,6 +27,7 @@ const categories = [
   "samoloty",
   "z oświetleniem",
   "z relacją",
+  "gpm",
   "darmowe",
 ];
 
@@ -132,8 +133,8 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
           setActiveList={setActiveList}
         />
       )}
-      {/* CATEGORIES LIST */}
       <div className={navState ? "relative mx-8 max-sm:mx-0" : "hidden"}>
+        {/* CATEGORIES LIST */}
         <ul className="flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 ">
           {categories.map((category, index) => (
             <>
@@ -151,6 +152,7 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
             </>
           ))}
         </ul>
+        {/* SCALES LIST */}
         <ul className="flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light dark:text-opacity-60 text-opacity-60 max-sm:dark:text-opacity-100 max-sm:text-opacity-100 text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 ">
           {scales.map((scale, index) => (
             <>
