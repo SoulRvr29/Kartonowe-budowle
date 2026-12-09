@@ -137,7 +137,11 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
         />
       )}
 
-      <div className={navState ? "relative mx-8 max-sm:mx-0" : "hidden"}>
+      <div
+        className={
+          navState ? "relative mx-8 max-sm:mx-0 max-sm:pb-2" : "hidden"
+        }
+      >
         {/* CATEGORIES LIST */}
         <ul
           className={`${categoriesState ? "flex" : "max-sm:hidden"} flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 `}
@@ -146,6 +150,7 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
             <>
               {" "}
               <Nav_li
+                key={category}
                 name={category}
                 activeList={activeList}
                 setActiveList={setActiveList}
@@ -220,10 +225,11 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
           wybierz skalę
         </button>
       </div>
-      <div className="hidden max-sm:flex mx-auto pt-2">
+      <hr className="max-sm:block hidden grad-hr" />
+      <div className="hidden max-sm:flex mx-auto ">
         Aktualna lista:&nbsp;
         <span className="text-accent-4 dark:text-accent-2">
-          {activeList.includes(":") ? `skala: ${activeList}` : activeList}
+          {activeList.includes(":") ? `skala ${activeList}` : activeList}
         </span>{" "}
       </div>
       {/* NAVIGATION */}

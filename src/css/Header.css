@@ -46,7 +46,8 @@ h1 div {
     var(--accent) 50%,
     black 150%
   );
-  filter: drop-shadow(-2px -2px 3px rgba(255, 255, 255, 0.15)) !important;
+  filter: drop-shadow(0px 0px 0px rgba(255, 255, 255, 0.15)) !important;
+  /* filter: drop-shadow(-2px -2px 3px rgba(255, 255, 255, 0.15)) !important; */
   /* background-image: linear-gradient(
     150deg,
     white 0%,

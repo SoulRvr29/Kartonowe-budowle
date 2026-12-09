@@ -47,7 +47,7 @@ const Home = () => {
         loadingElement={<div class="loader"></div>}
       >
         {/* <hr className="grad-hr" /> */}
-        <header className="Home-header dark:bg-text-dark dark:bg-opacity-30  bg-gradient-to-b from-transparent via-[rgba(255,255,255,0.2)] dark:via-[rgba(0,122,204,0.15)] to-transparent z-10 px-8 max-sm:px-4 py-4 pb-0 max-sm:py-0 relative ">
+        <header className="Home-header article-header dark:bg-text-dark dark:bg-opacity-30  bg-gradient-to-b from-transparent via-[rgba(255,255,255,0.2)] dark:via-[rgba(0,122,204,0.15)] to-transparent z-10 px-8 max-sm:px-4 py-4 pb-0 max-sm:py-0 relative ">
           {/* <div className="max-xl:block grid grid-cols-2 "> */}
           <div
             className={

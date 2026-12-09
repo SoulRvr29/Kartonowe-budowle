@@ -30,6 +30,19 @@ const map = ({ mapSize, setMapSize }) => {
           </button>
         </div>
       )}
+      {mapActive && (
+        <div className=" grid place-content-center text-xl bg-opacity-30 absolute z-10 bottom-2 left-2 max-sm:left-0 max-sm:bottom-0  ">
+          <button
+            onClick={() => {
+              setMapActive(false);
+              setMapSize(false);
+            }}
+            className="text-white text-sm max-sm:text-xs drop-shadow-[0_0_4px_black] bg-black bg-opacity-30 px-2 pb-[1px] rounded-xl border border-transparent hover:border-white"
+          >
+            Dezaktywuj mapę
+          </button>
+        </div>
+      )}
       <div className="z-10 absolute right-3 top-3 flex flex-col  ">
         {/* map size button */}
         <button
