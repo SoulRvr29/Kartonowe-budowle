@@ -1,7 +1,7 @@
 import Card from "./Card.jsx";
 import modelsData from "../data/models-data.json";
 import { useState, useRef } from "react";
-import { FaCaretLeft, FaCaretRight, FaArrowsLeftRight } from "react-icons/fa6";
+import { FaCaretLeft, FaCaretRight } from "react-icons/fa6";
 import SearchBar from "./SearchBar.jsx";
 
 const scales = modelsData
@@ -100,6 +100,8 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
   const [navState, setNavState] = useState(true);
   const [data, setData] = useState(completeData);
   const [activeList, setActiveList] = useState("wszystko");
+  const [categoriesState, setCategoriesState] = useState(false);
+  const [scalesState, setScalesState] = useState(false);
 
   const navWidth = useRef(null);
 
@@ -135,7 +137,9 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
       )}
       <div className={navState ? "relative mx-8 max-sm:mx-0" : "hidden"}>
         {/* CATEGORIES LIST */}
-        <ul className="flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 ">
+        <ul
+          className={`${categoriesState ? "flex" : "max-sm:hidden"} flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 `}
+        >
           {categories.map((category, index) => (
             <>
               {" "}
@@ -152,8 +156,11 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
             </>
           ))}
         </ul>
+
         {/* SCALES LIST */}
-        <ul className="flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light dark:text-opacity-60 text-opacity-60 max-sm:dark:text-opacity-100 max-sm:text-opacity-100 text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 ">
+        <ul
+          className={`${scalesState ? "flex" : "max-sm:hidden"} flex mt-1 max-sm:text-sm flex-wrap gap-x-[0.4rem]  max-[700px]:gap-[0.2rem] w-full text-center justify-center nav-clamp tracking-wide dark:text-text-light dark:text-opacity-60 text-opacity-60 max-sm:dark:text-opacity-100 max-sm:text-opacity-100 text-bkg bg-opacity-30 font-semibold px-6 max-sm:px-4 text-lg max-sm:gap-1 max-sm:mt-2 `}
+        >
           {scales.map((scale, index) => (
             <>
               <Nav_li
@@ -170,6 +177,24 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
             </>
           ))}
         </ul>
+        <button
+          className={`${categoriesState ? "hidden" : "max-sm:flex"} hidden mx-auto border rounded-md px-2 mt-2 bg-bkg bg-opacity-20 dark:bg-accent dark:bg-opacity-40`}
+          onClick={() => {
+            setCategoriesState(true);
+            setScalesState(false);
+          }}
+        >
+          wybierz kategorię
+        </button>
+        <button
+          className={`${scalesState ? "hidden" : "max-sm:flex"} hidden mx-auto border rounded-md px-2 mt-2 bg-bkg bg-opacity-20 dark:bg-accent dark:bg-opacity-40`}
+          onClick={() => {
+            setScalesState(true);
+            setCategoriesState(false);
+          }}
+        >
+          wybierz skalę
+        </button>
       </div>
       {/* NAVIGATION */}
       <nav
