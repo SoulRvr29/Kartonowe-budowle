@@ -2,6 +2,7 @@ import Card from "./Card.jsx";
 import modelsData from "../data/models-data.json";
 import { useState, useRef } from "react";
 import { FaCaretLeft, FaCaretRight } from "react-icons/fa6";
+import { IoIosClose } from "react-icons/io";
 import SearchBar from "./SearchBar.jsx";
 
 const scales = modelsData
@@ -135,6 +136,7 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
           setActiveList={setActiveList}
         />
       )}
+
       <div className={navState ? "relative mx-8 max-sm:mx-0" : "hidden"}>
         {/* CATEGORIES LIST */}
         <ul
@@ -156,6 +158,17 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
             </>
           ))}
         </ul>
+        {categoriesState && (
+          <button
+            onClick={() => setCategoriesState(false)}
+            className="flex mx-auto pt-2"
+          >
+            <IoIosClose
+              size={22}
+              className="border rounded-full bg-opacity-75 size-max"
+            />
+          </button>
+        )}
 
         {/* SCALES LIST */}
         <ul
@@ -177,6 +190,17 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
             </>
           ))}
         </ul>
+        {scalesState && (
+          <button
+            onClick={() => setScalesState(false)}
+            className="flex mx-auto pt-2"
+          >
+            <IoIosClose
+              size={22}
+              className="border rounded-full bg-opacity-75 size-max"
+            />
+          </button>
+        )}
         <button
           className={`${categoriesState ? "hidden" : "max-sm:flex"} hidden mx-auto border rounded-md px-2 mt-2 bg-bkg bg-opacity-20 dark:bg-accent dark:bg-opacity-40`}
           onClick={() => {
@@ -196,11 +220,17 @@ const Nav = ({ overlap, setOverlap, headerSticky }) => {
           wybierz skalę
         </button>
       </div>
+      <div className="hidden max-sm:flex mx-auto pt-2">
+        Aktualna lista:&nbsp;
+        <span className="text-accent-4 dark:text-accent-2">
+          {activeList.includes(":") ? `skala: ${activeList}` : activeList}
+        </span>{" "}
+      </div>
       {/* NAVIGATION */}
       <nav
         className={
           navState === true
-            ? "max-sm:mx-0 mx-8 relative grid overflow-y-hidden overflow-x-scroll max-md:px-0 px-8 pt-2 " +
+            ? "max-sm:mx-0 mx-8 relative grid overflow-y-hidden overflow-x-scroll max-md:px-0 px-8 pt-2 max-sm:pt-0 " +
               (!overlap && "pl-20")
             : "relative h-5"
         }
