@@ -1130,6 +1130,218 @@ const Apollo13Report = () => {
                       />
                     </PhotoView>
                   </div>
+                  <p>
+                    W górnej części kabiny zawieszony będzie taki oto
+                    peryskop/teleskop. Przed nim zamontowany będzie żółty
+                    uchwyt.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b108.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b108.webp"
+                        alt="peryskop i żółty uchwyt w górnej części kabiny - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b109.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b109.webp"
+                        alt="peryskop i żółty uchwyt w górnej części kabiny - widok 2"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Uchwyt wraz z dodatkową siatką wkleiłem na swoje miejsce.
+                    Zamontowałem też dwie białe diody SMD 1208, które będą
+                    oświetlać całą kabinę.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b110.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b110.webp"
+                        alt="uchwyt, siatka i diody oświetlające kabinę - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b111.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b111.webp"
+                        alt="uchwyt, siatka i diody oświetlające kabinę - widok 2"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b112.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b112.webp"
+                        alt="uchwyt, siatka i diody oświetlające kabinę - widok 3"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Teleskopu jeszcze nie przyklejam, a jedynie wetknąłem go w
+                    siatkę. Za siatką otwór na teleskop jest o wiele za duży.
+                    Zobaczę, jak będzie pasował przy okazji przyklejania
+                    zewnętrznych elementów.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b113.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b113.webp"
+                        alt="teleskop wetknięty w siatkę - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b114.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b114.webp"
+                        alt="teleskop wetknięty w siatkę - widok 2"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Uchwyt wykonałem z drutu na podstawie szablonu. Byłem
+                    zadowolony z efektu, dopóki nie zacząłem porównywać wyglądu
+                    z rzeczywistością, bo jednak to "ucho" pośrodku powinno być
+                    dużo większe.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b115.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b115.webp"
+                        alt="uchwyt wykonany z drutu na podstawie szablonu"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Teraz czeka mnie połączenie bocznych ścianek z przednią
+                    ścianą kabiny. Zrobiłem więc kilka porządnych zdjęć, bo to
+                    ostatni moment, kiedy można łatwo zobaczyć od środka dwie
+                    połączone ze sobą połówki.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b116.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b116.webp"
+                        alt="wnętrze kabiny z połączonymi połówkami - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b117.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b117.webp"
+                        alt="wnętrze kabiny z połączonymi połówkami - widok 2"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b118.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b118.webp"
+                        alt="wnętrze kabiny z połączonymi połówkami - widok 3"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b119.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b119.webp"
+                        alt="wnętrze kabiny z połączonymi połówkami - widok 4"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b120.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b120.webp"
+                        alt="wnętrze kabiny z połączonymi połówkami - widok 5"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b121.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b121.webp"
+                        alt="wnętrze kabiny z połączonymi połówkami - widok 6"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b122.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b122.webp"
+                        alt="wnętrze kabiny z połączonymi połówkami - widok 7"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b123.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b123.webp"
+                        alt="wnętrze kabiny z połączonymi połówkami - widok 8"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Tak prezentuje się oświetlenie kabiny. Użyłem białych diod o
+                    zimnej barwie światła.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b124.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b124.webp"
+                        alt="oświetlenie kabiny zimnym białym światłem - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b125.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b125.webp"
+                        alt="oświetlenie kabiny zimnym białym światłem - widok 2"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b126.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b126.webp"
+                        alt="oświetlenie kabiny zimnym białym światłem - widok 3"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b127.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b127.webp"
+                        alt="oświetlenie kabiny zimnym białym światłem - widok 4"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b128.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b128.webp"
+                        alt="oświetlenie kabiny zimnym białym światłem - widok 5"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Tak wyglądają podświetlane panele. W rzeczywistości słabiej
+                    je widać, a przy włączonych górnych światłach to już w
+                    ogóle. Zdjęcia zrobiłem z długim czasem naświetlania.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b129.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b129.webp"
+                        alt="podświetlane panele sfotografowane z długim czasem naświetlania - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b130.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b130.webp"
+                        alt="podświetlane panele sfotografowane z długim czasem naświetlania - widok 2"
+                      />
+                    </PhotoView>
+                  </div>
                   <p>Ciąg dalszy relacji wkrótce...</p>
                 </>
               )}
