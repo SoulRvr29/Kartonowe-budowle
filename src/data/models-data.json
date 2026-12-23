@@ -1776,7 +1776,7 @@
     "new": false,
     "component": "Apollo13",
     "typ": "astronautyka",
-    "oświetlenie": false,
+    "oświetlenie": true,
     "rok ukończenia": 9999,
     "link": "/Apollo13",
     "cover": "models/apollo13/apollo13-cover.jpg",

@@ -1342,6 +1342,157 @@ const Apollo13Report = () => {
                       />
                     </PhotoView>
                   </div>
+                  <p>
+                    Zabrałem się za podłączanie elektroniki. Oto elementy, które
+                    będę musiał zmieścić we wnęce pod podłogą kabiny:
+                    akumulator, potencjometr, włącznik, kilka rezystorów,
+                    tranzystor i dwa złącza.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b132.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b132.webp"
+                        alt="elementy elektroniki do umieszczenia we wnęce pod podłogą kabiny"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Postanowiłem dodać regulację jasności diod, które oświetlają
+                    kabinę. Kupiłem do tego celu płaski potencjometr obrotowy,
+                    ponieważ zwykłego potencjometru nie miałbym gdzie zmieścić.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b131.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b131.webp"
+                        alt="płaski potencjometr obrotowy do regulacji jasności oświetlenia kabiny"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Włącznik i potencjometr przymocowałem do kawałka tektury.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b133.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b133.webp"
+                        alt="włącznik i potencjometr przymocowane do kawałka tektury - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b134.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b134.webp"
+                        alt="włącznik i potencjometr przymocowane do kawałka tektury - widok 2"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Wyciąłem niewielką przerwę, w której umieszczę sterowanie.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b135.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b135.webp"
+                        alt="niewielka przerwa na sterowanie"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Podłączyłem pozostałe elementy. Musiałem się sporo
+                    nakombinować, żeby to wszystko pomieścić, ale ostatecznie
+                    się udało. Na rogach dodałem magnesy, na których będzie
+                    trzymać się pokrywa.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b136.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b136.webp"
+                        alt="podłączone elementy elektroniki i magnesy do mocowania pokrywy - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b137.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b137.webp"
+                        alt="podłączone elementy elektroniki i magnesy do mocowania pokrywy - widok 2"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Z lewej strony umieściłem dwa wystające piny, przez które
+                    można naładować akumulator. Wykorzystuję do tego prosty
+                    moduł ładowania, który można podłączyć pod USB.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b138.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b138.webp"
+                        alt="piny do ładowania akumulatora i moduł ładowania USB - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b139.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b139.webp"
+                        alt="piny do ładowania akumulatora i moduł ładowania USB - widok 2"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Z prawej strony umieściłem gniazdo, do którego można
+                    podłączyć zewnętrzne zasilanie.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b140.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b140.webp"
+                        alt="gniazdo zewnętrznego zasilania po prawej stronie"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Trochę przeliczyłem się z grubością akumulatora i jednak
+                    wystaje o jakieś pół milimetra. Nie mogę go osadzić niżej,
+                    bo dociskał by wtedy pokrętło potencjometru. Po prostu
+                    dorobię nową pokrywę, cieńszą w tym miejscu.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b141.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b141.webp"
+                        alt="akumulator wystający ponad wnękę o około pół milimetra"
+                      />
+                    </PhotoView>
+                  </div>
+                  <p>
+                    Dzięki regulacji mogę teraz przygaszać oświetlenie kabiny i
+                    wtedy o wiele lepiej widać podświetlane panele sterowania.
+                  </p>
+                  <div className="report-photo-group">
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b142.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b142.webp"
+                        alt="przygaszone oświetlenie kabiny i podświetlane panele sterowania - widok 1"
+                      />
+                    </PhotoView>
+                    <PhotoView src="https://www.modelcraft.pl/models/apollo13/build/full-res/apollo13-b143.webp">
+                      <LazyLoadImage
+                        className="report-photo"
+                        src="https://www.modelcraft.pl/models/apollo13/build/thumb/apollo13-thumb-b143.webp"
+                        alt="przygaszone oświetlenie kabiny i podświetlane panele sterowania - widok 2"
+                      />
+                    </PhotoView>
+                  </div>
                   <p>Ciąg dalszy relacji wkrótce...</p>
                 </>
               )}
