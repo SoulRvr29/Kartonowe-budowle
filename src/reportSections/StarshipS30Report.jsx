@@ -21,7 +21,11 @@ const StarshipS30Report = () => {
 
       {reportState === true && (
         <div className="pt-2 pb-6">
-          <PhotoProvider loadingElement={<div className="loader"></div>}>
+          <PhotoProvider
+            maskOpacity={0.5}
+            maskClassName="backdrop-blur-sm"
+            loadingElement={<div className="loader"></div>}
+          >
             <PaginationNav
               currentPage={currentPage}
               setCurrentPage={setCurrentPage}
